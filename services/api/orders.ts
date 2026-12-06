@@ -56,7 +56,7 @@ export const ordersApi = {
         query = applySourceFilter(query, filters.source);
         if (filters.searchTerm) {
           query = query.or(
-            `id.ilike.%${filters.searchTerm}%,customer_name.ilike.%${filters.searchTerm}%,phone.ilike.%${filters.searchTerm}%`
+            `id.ilike.%${filters.searchTerm}%,customer_name.ilike.%${filters.searchTerm}%,phone.ilike.%${filters.searchTerm}%,product_name.ilike.%${filters.searchTerm}%`
           );
         }
         if (filters.productName) {
@@ -97,7 +97,7 @@ export const ordersApi = {
       query = applySourceFilter(query, filters.source);
       if (filters.searchTerm) {
         query = query.or(
-          `id.ilike.%${filters.searchTerm}%,customer_name.ilike.%${filters.searchTerm}%,phone.ilike.%${filters.searchTerm}%`
+          `id.ilike.%${filters.searchTerm}%,customer_name.ilike.%${filters.searchTerm}%,phone.ilike.%${filters.searchTerm}%,product_name.ilike.%${filters.searchTerm}%`
         );
       }
       if (filters.productName) {
